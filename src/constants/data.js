@@ -37,45 +37,45 @@ export const PROJECTS = [
 export const SKILLS = [
   {
     id: 1,
-    name: 'HTML & CSS',
-    emoji: '🧩',
-    level: 95,
-    desc: 'Semantic markup & responsive layout'
+    name: 'Programming Basics',
+    emoji: '💻',
+    level: 75,
+    desc: 'Có kiến thức cơ bản về lập trình và khả năng hiểu logic ứng dụng'
   },
   {
     id: 2,
-    name: 'JavaScript',
-    emoji: '⚡',
-    level: 90,
-    desc: 'ES6+, DOM, async patterns'
+    name: 'Requirement Analysis',
+    emoji: '📋',
+    level: 92,
+    desc: 'Hiểu và phân tích yêu cầu kinh doanh bằng BRD, SRS, User Story, Use Case và Activity Diagram'
   },
   {
     id: 3,
-    name: 'React',
-    emoji: '⚛️',
-    level: 88,
-    desc: 'Components, hooks, state management'
+    name: 'OOP & API',
+    emoji: '🔌',
+    level: 78,
+    desc: 'Nắm được khái niệm OOP và hiểu cơ bản về API trong phát triển hệ thống'
   },
   {
     id: 4,
-    name: 'Tailwind CSS',
-    emoji: '🎨',
-    level: 85,
-    desc: 'Utility-first design & theming'
+    name: 'SQL',
+    emoji: '🗃️',
+    level: 80,
+    desc: 'Có hiểu biết cơ bản về SQL để truy vấn và phân tích dữ liệu'
   },
   {
     id: 5,
-    name: 'Accessibility',
-    emoji: '♿',
-    level: 78,
-    desc: 'ARIA, keyboard navigation'
+    name: 'Git & GitHub',
+    emoji: '🧰',
+    level: 72,
+    desc: 'Biết cách làm việc cơ bản với git và github trong quy trình quản lý mã nguồn'
   },
   {
     id: 6,
-    name: 'Performance',
-    emoji: '🚀',
-    level: 80,
-    desc: 'Optimizations & best practices'
+    name: 'Analysis & Planning',
+    emoji: '🧭',
+    level: 88,
+    desc: 'Có khả năng phân tích, lên kế hoạch và tổ chức công việc hiệu quả'
   }
 ];
 

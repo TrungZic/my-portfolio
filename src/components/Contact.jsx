@@ -25,8 +25,8 @@ const Contact = () => {
   return (
     <section id="contact" className="contact-section">
       <div className="container">
-        <h2 className="text-4xl font-bold mb-4 text-center">Hãy liên hệ với tôi</h2>
-        <p className="text-[--muted] mb-8 text-center">Tôi luôn sẵn sàng với cơ hội mới — gửi cho tôi một tin nhắn nhé.</p>
+        <h2 className="text-4xl font-bold mb-4 text-center">Hãy trao đổi về dự án</h2>
+        <p className="text-[--muted] mb-8 text-center">Tôi sẵn sàng hỗ trợ phân tích nghiệp vụ, tối ưu quy trình và xây dựng roadmap dựa trên dữ liệu.</p>
 
         <div className="contact-links">
           <div className="contact-links-row">

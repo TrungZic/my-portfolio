@@ -7,7 +7,7 @@ const Footer = () => {
   return (
     <footer className="footer-section">
       <div className="footer-content">
-        <p className="footer-text">© {currentYear} Portfolio của tôi. Được tạo với React & Tailwind CSS.</p>
+        <p className="footer-text">© {currentYear} Portfolio của Hoàng Văn Trung — Business Analyst.</p>
       </div>
     </footer>
   );

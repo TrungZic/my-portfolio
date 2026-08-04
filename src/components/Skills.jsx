@@ -16,8 +16,8 @@ const Skills = () => {
   return (
     <section id="skills" className="skills-wrapper">
       <div className="container">
-        <h2 className="text-4xl font-bold mb-6 text-center">Kỹ năng Front-End</h2>
-        <p className="lead text-center mb-8">Các kỹ năng chính tôi sử dụng để xây dựng giao diện hiện đại, nhanh và dễ dùng.</p>
+        <h2 className="text-4xl font-bold mb-6 text-center">Kỹ năng Business Analyst</h2>
+        <p className="lead text-center mb-8">Tôi tập trung vào phân tích nghiệp vụ, tối ưu quy trình và hỗ trợ ra quyết định dựa trên dữ liệu và KPI thực tế.</p>
 
         <div className="skills-container">
           {SKILLS.map((skill) => (
